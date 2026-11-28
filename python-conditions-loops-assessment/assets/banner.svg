@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Python Conditions and Loops Assessment banner">
+<title>Python Conditions &amp; Loops Assessment</title>
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;}
+.m{font-family:Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Courier New',monospace;}
+.n{animation:pop .6s ease-out both;}
+@keyframes pop{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.n{animation:none;}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="0.55" stop-color="#5b21b6"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect width="1000" height="260" rx="18" fill="url(#bg)"/>
+<circle cx="930" cy="40" r="120" fill="#ffffff" opacity="0.05"/>
+<circle cx="80" cy="260" r="90" fill="#ffffff" opacity="0.05"/>
+<text class="n" style="animation-delay:0.25s" x="40" y="82" font-size="26" font-weight="700" fill="#ffffff">Python Conditions &amp; Loops Assessment</text>
+<text class="n" style="animation-delay:0.5s" x="40" y="114" font-size="16" fill="#e0e7ff">Scholarship eligibility checker and pharmacy sales manager</text>
+<g class="n" style="animation-delay:0.6s"><rect x="40" y="146" width="145.6" height="28" rx="14" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.55"/><text x="112.8" y="165" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">if / elif / else</text></g>
+<g class="n" style="animation-delay:0.8s"><rect x="195.6" y="146" width="122.8" height="28" rx="14" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.55"/><text x="257.0" y="165" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">for + range()</text></g>
+<g class="n" style="animation-delay:1.0s"><rect x="328.4" y="146" width="84.8" height="28" rx="14" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.55"/><text x="370.79999999999995" y="165" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">counters</text></g>
+<g class="n" style="animation-delay:1.2s"><rect x="40" y="186" width="115.19999999999999" height="28" rx="14" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.55"/><text x="97.6" y="205" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">accumulators</text></g>
+<g class="n" style="animation-delay:1.4s"><rect x="165.2" y="186" width="145.6" height="28" rx="14" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.55"/><text x="238.0" y="205" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">input validation</text></g>
+<g class="n" style="animation-delay:1.6s"><rect x="320.79999999999995" y="186" width="92.39999999999999" height="28" rx="14" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.55"/><text x="366.99999999999994" y="205" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">functions</text></g>
+<text class="n" style="animation-delay:2.25s" x="40" y="238" font-size="13" fill="#c7d2fe">Muhammad Wasi Faiz  |  github.com/muhammadwasifaiz</text>
+<g class="n" style="animation-delay:0.4s"><rect x="600" y="34" width="360" height="192" rx="12" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.25"/><path d="M600,46 a12,12 0 0 1 12,-12 H948 a12,12 0 0 1 12,12 V64 H600 Z" fill="#1e293b"/><circle cx="620" cy="49" r="5" fill="#ef4444"/><circle cx="638" cy="49" r="5" fill="#f59e0b"/><circle cx="656" cy="49" r="5" fill="#22c55e"/><text x="780" y="53" font-size="11" fill="#94a3b8" text-anchor="middle">main.py</text></g>
+<text class="n m" style="animation-delay:0.8s" x="618" y="90" font-size="13" xml:space="preserve"><tspan fill="#c084fc">if </tspan><tspan fill="#e2e8f0">marks &gt;= </tspan><tspan fill="#fdba74">90</tspan><tspan fill="#e2e8f0">:</tspan></text>
+<text class="n m" style="animation-delay:1.15s" x="618" y="107" font-size="13" xml:space="preserve"><tspan fill="#e2e8f0">    award = </tspan><tspan fill="#86efac">"Full"</tspan></text>
+<text class="n m" style="animation-delay:1.5s" x="618" y="124" font-size="13" xml:space="preserve"><tspan fill="#c084fc">elif </tspan><tspan fill="#e2e8f0">marks &gt;= </tspan><tspan fill="#fdba74">80</tspan><tspan fill="#e2e8f0">:</tspan></text>
+<text class="n m" style="animation-delay:1.85s" x="618" y="141" font-size="13" xml:space="preserve"><tspan fill="#e2e8f0">    award = </tspan><tspan fill="#86efac">"Partial"</tspan></text>
+<text class="n m" style="animation-delay:2.2s" x="618" y="158" font-size="13" xml:space="preserve"><tspan fill="#e2e8f0"></tspan></text>
+<text class="n m" style="animation-delay:2.55s" x="618" y="175" font-size="13" xml:space="preserve"><tspan fill="#c084fc">for </tspan><tspan fill="#e2e8f0">n </tspan><tspan fill="#c084fc">in </tspan><tspan fill="#7dd3fc">range</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fdba74">1</tspan><tspan fill="#e2e8f0">, count + </tspan><tspan fill="#fdba74">1</tspan><tspan fill="#e2e8f0">):</tspan></text>
+<text class="n m" style="animation-delay:2.9s" x="618" y="192" font-size="13" xml:space="preserve"><tspan fill="#c084fc">    if </tspan><tspan fill="#e2e8f0">quantity &lt;= stock:</tspan></text>
+<text class="n m" style="animation-delay:3.25s" x="618" y="209" font-size="13" xml:space="preserve"><tspan fill="#e2e8f0">        revenue += quantity * price</tspan></text>
+<rect x="618" y="214" width="8" height="2" fill="#e2e8f0"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>

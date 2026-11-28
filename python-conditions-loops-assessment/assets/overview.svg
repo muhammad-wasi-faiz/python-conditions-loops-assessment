@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 506" width="1000" height="506" role="img" aria-label="Overview of the two tasks">
+<title>Overview of the two tasks</title>
+<desc>One card per task: file, topic, input, rules, output and concepts</desc>
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;}
+.m{font-family:Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Courier New',monospace;}
+.n{animation:pop .6s ease-out both;}
+@keyframes pop{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.n{animation:none;}}
+</style>
+<defs>
+<marker id="ah-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ah-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+<marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="1000" height="506" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="700" fill="#1e293b" text-anchor="start" >Assessment overview: two console programs</text>
+<g class="n" style="animation-delay:0.0s"><rect x="20" y="56" width="470" height="430" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/><path d="M20,70 a14,14 0 0 1 14,-14 H476 a14,14 0 0 1 14,14 V128 H20 Z" fill="#dbeafe"/><line x1="20" y1="128" x2="490" y2="128" stroke="#2563eb" stroke-width="1.5"/>
+<text x="40" y="84" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="start" >Task 1</text>
+<text x="40" y="108" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >student_scholarship_system.py</text>
+</g>
+<g class="n" style="animation-delay:0.35s">
+<text x="40" y="150" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start" >Topic</text>
+<text x="112" y="150" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Conditional statements (if / elif / else)</text>
+<text x="40" y="184" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start" >Input</text>
+<text x="112" y="184" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >name, marks (%), attendance (%),</text>
+<text x="112" y="203" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >monthly family income (Rs.)</text>
+<text x="40" y="237" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="start" >Rules</text>
+<circle cx="118" cy="233" r="3" fill="#7c3aed"/>
+<text x="128" y="237" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >marks ≥ 80%</text>
+<circle cx="118" cy="252" r="3" fill="#7c3aed"/>
+<text x="128" y="256" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >attendance ≥ 85%</text>
+<circle cx="118" cy="271" r="3" fill="#7c3aed"/>
+<text x="128" y="275" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >income ≤ Rs. 50,000</text>
+<circle cx="118" cy="290" r="3" fill="#7c3aed"/>
+<text x="128" y="294" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >marks ≥ 90 = Full, 80 to 89.99 = Partial</text>
+<circle cx="118" cy="309" r="3" fill="#7c3aed"/>
+<text x="128" y="313" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >every failed rule gets a reason</text>
+<text x="40" y="347" font-size="13" font-weight="700" fill="#16a34a" text-anchor="start" >Output</text>
+<text x="112" y="347" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >Evaluation report with PASS / FAIL per</text>
+<text x="112" y="366" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >rule, the scholarship level or all reasons</text>
+<text x="40" y="417" font-size="13" font-weight="700" fill="#d97706" text-anchor="start" >Concepts</text>
+<rect x="112" y="401" width="128.4" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="176.2" y="417" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >if / elif / else</text>
+<rect x="248.4" y="401" width="156.0" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="326.4" y="417" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >comparison operators</text>
+<rect x="112" y="431" width="128.4" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="176.2" y="447" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >input validation</text>
+<rect x="248.4" y="431" width="80.1" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="288.45" y="447" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >functions</text>
+<rect x="336.5" y="431" width="80.1" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="376.55" y="447" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >f-strings</text>
+</g>
+<g class="n" style="animation-delay:0.7s"><rect x="510" y="56" width="470" height="430" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/><path d="M510,70 a14,14 0 0 1 14,-14 H966 a14,14 0 0 1 14,14 V128 H510 Z" fill="#ede9fe"/><line x1="510" y1="128" x2="980" y2="128" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="530" y="84" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="start" >Task 2</text>
+<text x="530" y="108" font-size="16" font-weight="700" fill="#4c1d95" text-anchor="start" class="m" >pharmacy_inventory_system.py</text>
+</g>
+<g class="n" style="animation-delay:1.05s">
+<text x="530" y="150" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="start" >Topic</text>
+<text x="602" y="150" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Loops (for, range(), counters, accumulators)</text>
+<text x="530" y="184" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start" >Input</text>
+<text x="602" y="184" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >medicine count, then for each medicine:</text>
+<text x="602" y="203" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >name, stock, price (Rs.), quantity sold</text>
+<text x="530" y="237" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="start" >Rules</text>
+<circle cx="608" cy="233" r="3" fill="#7c3aed"/>
+<text x="618" y="237" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >sale accepted only if quantity ≤ stock</text>
+<circle cx="608" cy="252" r="3" fill="#7c3aed"/>
+<text x="618" y="256" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >remaining = stock − quantity</text>
+<circle cx="608" cy="271" r="3" fill="#7c3aed"/>
+<text x="618" y="275" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >warning when remaining stock &lt; 10</text>
+<circle cx="608" cy="290" r="3" fill="#7c3aed"/>
+<text x="618" y="294" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >revenue accumulator, restock counter</text>
+<text x="530" y="328" font-size="13" font-weight="700" fill="#16a34a" text-anchor="start" >Output</text>
+<text x="602" y="328" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >Message for every sale and a final report:</text>
+<text x="602" y="347" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start" >processed, revenue, restock list</text>
+<text x="530" y="398" font-size="13" font-weight="700" fill="#d97706" text-anchor="start" >Concepts</text>
+<rect x="602" y="382" width="107.7" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="655.85" y="398" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >for + range()</text>
+<rect x="717.7" y="382" width="93.9" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="764.6500000000001" y="398" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >accumulator</text>
+<rect x="819.6" y="382" width="73.2" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="856.2" y="398" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >counters</text>
+<rect x="602" y="412" width="149.1" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="676.55" y="428" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >conditions in loops</text>
+<rect x="759.1" y="412" width="87.0" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="802.6" y="428" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >validation</text>
+</g>
+</svg>

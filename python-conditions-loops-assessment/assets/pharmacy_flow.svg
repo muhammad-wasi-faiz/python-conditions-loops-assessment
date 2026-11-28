@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1056" width="960" height="1056" role="img" aria-label="Program flow: pharmacy_inventory_system.py">
+<title>Program flow: pharmacy_inventory_system.py</title>
+<desc>Flow chart: count input, for loop over medicines, stock check, revenue accumulator, low stock warning, final report</desc>
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;}
+.m{font-family:Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Courier New',monospace;}
+.n{animation:pop .6s ease-out both;}
+@keyframes pop{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.n{animation:none;}}
+</style>
+<defs>
+<marker id="ah-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ah-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+<marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="960" height="1056" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start" >Pharmacy sales flow</text>
+<g class="n" style="animation-delay:0.0s">
+<rect x="270.0" y="24.0" width="140" height="40" rx="20.0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="340" y="48.9" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle" >Start</text>
+</g>
+<g class="n" style="animation-delay:0.12s">
+<polygon points="212.0,90.0 490.0,90.0 468.0,146.0 190.0,146.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<text x="340" y="113.9" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle" >Input: number of</text>
+<text x="340" y="131.9" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle" >medicines to process</text>
+</g>
+<g class="n" style="animation-delay:0.24s">
+<polygon points="340,178.0 470.0,222 340,266.0 210.0,222" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text x="340" y="217.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >Whole number</text>
+<text x="340" y="235.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >≥ 1?</text>
+</g>
+<g class="n" style="animation-delay:0.36s">
+<rect x="605.0" y="192.0" width="280" height="60" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="745" y="217.9" font-size="14" font-weight="600" fill="#7f1d1d" text-anchor="middle" >Show error message,</text>
+<text x="745" y="235.9" font-size="14" font-weight="600" fill="#7f1d1d" text-anchor="middle" >ask again</text>
+</g>
+<g class="n" style="animation-delay:0.48s">
+<rect x="170.0" y="298.0" width="340" height="56" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="340" y="322.1" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle" >total_revenue = 0</text>
+<text x="340" y="339.1" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle" >all counters = 0, restock list empty</text>
+</g>
+<g class="n" style="animation-delay:0.6s">
+<polygon points="190.0,420 216.0,385.0 464.0,385.0 490.0,420 464.0,455.0 216.0,455.0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text x="340" y="415.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >for number in</text>
+<text x="340" y="433.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >range(1, count + 1)</text>
+</g>
+<g class="n" style="animation-delay:0.72s">
+<polygon points="627.0,395.0 885.0,395.0 863.0,445.0 605.0,445.0" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<text x="745" y="424.9" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle" >Print final sales report</text>
+</g>
+<g class="n" style="animation-delay:0.84s">
+<rect x="685.0" y="470.0" width="120" height="36" rx="18.0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="745" y="492.9" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle" >End</text>
+</g>
+<g class="n" style="animation-delay:0.96s">
+<polygon points="192.0,508.0 510.0,508.0 488.0,564.0 170.0,564.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<text x="340" y="531.9" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle" >Input: name, stock, price,</text>
+<text x="340" y="549.9" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle" >quantity sold</text>
+</g>
+<g class="n" style="animation-delay:1.08s">
+<polygon points="340,594.0 470.0,634 340,674.0 210.0,634" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text x="340" y="629.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >All values</text>
+<text x="340" y="647.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >valid?</text>
+</g>
+<g class="n" style="animation-delay:1.2s">
+<rect x="605.0" y="604.0" width="280" height="60" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="745" y="629.9" font-size="14" font-weight="600" fill="#7f1d1d" text-anchor="middle" >Show error message,</text>
+<text x="745" y="647.9" font-size="14" font-weight="600" fill="#7f1d1d" text-anchor="middle" >ask that value again</text>
+</g>
+<g class="n" style="animation-delay:1.32s">
+<polygon points="340,708.0 470.0,748 340,788.0 210.0,748" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text x="340" y="743.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >Quantity</text>
+<text x="340" y="761.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >≤ stock?</text>
+</g>
+<g class="n" style="animation-delay:1.44s">
+<rect x="605.0" y="718.0" width="280" height="60" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="745" y="744.0" font-size="13" font-weight="600" fill="#7f1d1d" text-anchor="middle" >Reject sale, stock unchanged</text>
+<text x="745" y="761.0" font-size="13" font-weight="600" fill="#7f1d1d" text-anchor="middle" >rejected_sales += 1</text>
+</g>
+<g class="n" style="animation-delay:1.56s">
+<rect x="155.0" y="819.0" width="370" height="78" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="340" y="845.5" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle" >sale_amount = quantity × price</text>
+<text x="340" y="862.5" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle" >total_revenue += sale_amount</text>
+<text x="340" y="879.5" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle" >stock −= quantity; successful_sales += 1</text>
+</g>
+<g class="n" style="animation-delay:1.68s">
+<polygon points="340,934.0 475.0,974 340,1014.0 205.0,974" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text x="340" y="969.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >Remaining</text>
+<text x="340" y="987.9" font-size="14" font-weight="600" fill="#4c1d95" text-anchor="middle" >stock &lt; 10?</text>
+</g>
+<g class="n" style="animation-delay:1.8s">
+<rect x="26.0" y="939.0" width="140" height="70" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="96" y="962.2" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >Low-stock warning</text>
+<text x="96" y="978.2" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >restock_count += 1</text>
+<text x="96" y="994.2" font-size="12" font-weight="600" fill="#78350f" text-anchor="middle" >add name to list</text>
+</g>
+<path class="n" style="animation-delay:1.6s" d="M340,64 V90" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<path class="n" style="animation-delay:1.7s" d="M340,146 V178" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<path class="n" style="animation-delay:1.8s" d="M340,266 V298" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<g class="n" style="animation-delay:1.9s"><rect x="345.2" y="274" width="33.6" height="18" rx="4" fill="#ffffff"/>
+<text x="362" y="288" font-size="13" font-weight="700" fill="#16a34a" text-anchor="middle" >Yes</text>
+</g>
+<path class="n" style="animation-delay:2.0s" d="M470,222 H605" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-red)"/>
+<g class="n" style="animation-delay:2.1s"><rect x="538.8" y="202" width="26.4" height="18" rx="4" fill="#ffffff"/>
+<text x="552" y="216" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle" >No</text>
+</g>
+<path class="n" style="animation-delay:2.2s" d="M745,192 V118 H481" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-red)"/>
+<path class="n" style="animation-delay:2.3s" d="M340,354 V385" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<path class="n" style="animation-delay:2.4s" d="M490,420 H614" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<g class="n" style="animation-delay:2.5s"><rect x="531.6" y="400" width="40.8" height="18" rx="4" fill="#ffffff"/>
+<text x="552" y="414" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle" >Done</text>
+</g>
+<path class="n" style="animation-delay:2.6s" d="M745,445 V470" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<path class="n" style="animation-delay:2.7s" d="M340,455 V508" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:2.8s"><rect x="355.6" y="475" width="40.8" height="18" rx="4" fill="#ffffff"/>
+<text x="376" y="489" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >Next</text>
+</g>
+<path class="n" style="animation-delay:2.9s" d="M340,564 V594" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<path class="n" style="animation-delay:3.0s" d="M340,674 V708" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<g class="n" style="animation-delay:3.1s"><rect x="345.2" y="682" width="33.6" height="18" rx="4" fill="#ffffff"/>
+<text x="362" y="696" font-size="13" font-weight="700" fill="#16a34a" text-anchor="middle" >Yes</text>
+</g>
+<path class="n" style="animation-delay:3.2s" d="M470,634 H605" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-red)"/>
+<g class="n" style="animation-delay:3.3s"><rect x="538.8" y="614" width="26.4" height="18" rx="4" fill="#ffffff"/>
+<text x="552" y="628" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle" >No</text>
+</g>
+<path class="n" style="animation-delay:3.4s" d="M745,604 V536 H501" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-red)"/>
+<path class="n" style="animation-delay:3.5s" d="M340,788 V819" fill="none" stroke="#16a34a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-green)"/>
+<g class="n" style="animation-delay:3.6s"><rect x="345.2" y="796" width="33.6" height="18" rx="4" fill="#ffffff"/>
+<text x="362" y="810" font-size="13" font-weight="700" fill="#16a34a" text-anchor="middle" >Yes</text>
+</g>
+<path class="n" style="animation-delay:3.7s" d="M470,748 H605" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-red)"/>
+<g class="n" style="animation-delay:3.8s"><rect x="538.8" y="728" width="26.4" height="18" rx="4" fill="#ffffff"/>
+<text x="552" y="742" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle" >No</text>
+</g>
+<path class="n" style="animation-delay:3.9s" d="M340,897 V934" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<path class="n" style="animation-delay:4.0s" d="M860,778 V974 H477" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-red)"/>
+<path class="n" style="animation-delay:4.1s" d="M205,974 H168" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-amber)"/>
+<g class="n" style="animation-delay:4.2s"><rect x="173.2" y="943" width="33.6" height="18" rx="4" fill="#ffffff"/>
+<text x="190" y="957" font-size="13" font-weight="700" fill="#d97706" text-anchor="middle" >Yes</text>
+</g>
+<path class="n" style="animation-delay:4.3s" d="M340,1014 V1034 H14 V420 H188" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:4.4s"><rect x="348.8" y="1020" width="26.4" height="18" rx="4" fill="#ffffff"/>
+<text x="362" y="1034" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle" >No</text>
+</g>
+<path class="n" style="animation-delay:4.5s" d="M26,974 H14" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+<g class="n" style="animation-delay:5.52s"><rect x="545" y="266" width="390" height="118" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="561" y="292" font-size="14" font-weight="700" fill="#1e293b" text-anchor="start" >Legend</text>
+<rect x="561" y="306" width="26" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="599" y="319" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Input</text>
+<rect x="561" y="332" width="26" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="599" y="345" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Decision / loop</text>
+<rect x="561" y="358" width="26" height="16" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="599" y="371" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Success</text>
+<rect x="748" y="306" width="26" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="786" y="319" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Error / rejection</text>
+<rect x="748" y="332" width="26" height="16" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="786" y="345" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Warning</text>
+<rect x="748" y="358" width="26" height="16" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="786" y="371" font-size="13" font-weight="500" fill="#1e293b" text-anchor="start" >Start, end, report</text>
+</g>
+<circle r="6" fill="#2563eb" stroke="#ffffff" stroke-width="2"><animateMotion dur="14s" repeatCount="indefinite" path="M340,64 V1034 H14 V420 H188"/></circle>
+</svg>

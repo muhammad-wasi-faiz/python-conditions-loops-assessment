@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 905" width="1000" height="905" role="img" aria-label="UML module diagram of both Python files">
+<title>UML module diagram of both Python files</title>
+<desc>Module diagram: constants, functions and calls in both Python files</desc>
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;}
+.m{font-family:Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Courier New',monospace;}
+.n{animation:pop .6s ease-out both;}
+@keyframes pop{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.n{animation:none;}}
+</style>
+<defs>
+<marker id="ah-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ah-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+<marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="1000" height="905" fill="#ffffff"/>
+<g class="n" style="animation-delay:0.0s"><rect x="10" y="20" width="980" height="435" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M10,32 a12,12 0 0 1 12,-12 H978 a12,12 0 0 1 12,12 V60 H10 Z" fill="#1e293b"/>
+<text x="28" y="46" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >«module»</text>
+<text x="104" y="46" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start" class="m" >student_scholarship_system.py</text>
+</g>
+<g class="n" style="animation-delay:0.2s"><rect x="360" y="80" width="550" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="99" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >read_name()</text>
+<text x="374" y="116" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >asks for the name; rejects empty names and names with digits</text>
+</g>
+<g class="n" style="animation-delay:0.4s"><rect x="360" y="134" width="550" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="153" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >read_number(prompt, minimum, maximum=None)</text>
+<text x="374" y="170" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >asks for a number in range; rejects text, nan and inf</text>
+</g>
+<g class="n" style="animation-delay:0.6s"><rect x="360" y="188" width="550" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="207" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >read_yes_no(prompt)</text>
+<text x="374" y="224" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >asks y / n and returns True or False</text>
+</g>
+<g class="n" style="animation-delay:0.8s"><rect x="360" y="242" width="550" height="46" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="374" y="261" font-size="12.5" font-weight="700" fill="#4c1d95" text-anchor="start" class="m" >evaluate_student(marks, attendance, income)</text>
+<text x="374" y="278" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >if / elif / else rules (MIN_*, MAX_*) -&gt; (scholarship, reasons)</text>
+</g>
+<g class="n" style="animation-delay:1.0s"><rect x="360" y="296" width="550" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="374" y="315" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="start" class="m" >print_report(name, marks, attendance, income, scholarship, reasons)</text>
+<text x="374" y="332" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >prints the evaluation report (REPORT_WIDTH)</text>
+</g>
+<g class="n" style="animation-delay:0.72s">
+<rect x="28.0" y="181.0" width="240" height="60" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="148" y="207.1" font-size="13" font-weight="600" fill="#4c1d95" text-anchor="middle" >main()</text>
+<text x="148" y="224.1" font-size="13" font-weight="600" fill="#4c1d95" text-anchor="middle" >loops over students</text>
+</g>
+<g class="n" style="animation-delay:1.4s"><rect x="28" y="265.0" width="240" height="178" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="148" y="286.0" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle" >«constants»</text>
+<text x="40" y="307.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >MIN_MARKS = 80</text>
+<text x="40" y="324.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >FULL_SCHOLARSHIP_MARKS = 90</text>
+<text x="40" y="341.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >MIN_ATTENDANCE = 85</text>
+<text x="40" y="358.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >MAX_MONTHLY_INCOME = 50000</text>
+<text x="40" y="375.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >PERCENT_MIN = 0</text>
+<text x="40" y="392.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >PERCENT_MAX = 100</text>
+<text x="40" y="409.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >DECIMAL_PLACES = 2</text>
+<text x="40" y="426.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >REPORT_WIDTH = 52</text>
+</g>
+<path class="n" style="animation-delay:0.8s" d="M148,241.0 V265.0" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<g class="n" style="animation-delay:0.9s"><rect x="148.4" y="245.0" width="55.2" height="18" rx="4" fill="#ffffff"/>
+<text x="176" y="259.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle" >«uses»</text>
+</g>
+<path class="n" style="animation-delay:1.0s" d="M268,211.0 L360,103.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:1.1s"><rect x="287.40000000000003" y="141.6" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="155.6" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<path class="n" style="animation-delay:1.2s" d="M268,211.0 L360,157.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:1.3s"><rect x="287.40000000000003" y="171.3" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="185.3" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<path class="n" style="animation-delay:1.4s" d="M268,211.0 L360,211.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:1.5s"><rect x="287.40000000000003" y="201.0" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="215.0" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<path class="n" style="animation-delay:1.6s" d="M268,211.0 L360,265.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:1.7s"><rect x="287.40000000000003" y="230.7" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="244.7" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<path class="n" style="animation-delay:1.8s" d="M268,211.0 L360,319.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:1.9s"><rect x="287.40000000000003" y="260.4" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="274.4" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<g class="n" style="animation-delay:4.0s"><rect x="10" y="473" width="980" height="358" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M10,485 a12,12 0 0 1 12,-12 H978 a12,12 0 0 1 12,12 V513 H10 Z" fill="#1e293b"/>
+<text x="28" y="499" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >«module»</text>
+<text x="104" y="499" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start" class="m" >pharmacy_inventory_system.py</text>
+</g>
+<g class="n" style="animation-delay:4.2s"><rect x="360" y="533" width="550" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="552" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >read_name(prompt)</text>
+<text x="374" y="569" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >asks for a medicine name; it cannot be empty</text>
+</g>
+<g class="n" style="animation-delay:4.4s"><rect x="360" y="587" width="550" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="606" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >read_whole_number(prompt, minimum)</text>
+<text x="374" y="623" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >asks for a whole number of at least minimum</text>
+</g>
+<g class="n" style="animation-delay:4.6s"><rect x="360" y="641" width="550" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="660" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >read_price(prompt)</text>
+<text x="374" y="677" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >asks for a price above 0, rounded to PRICE_DECIMALS</text>
+</g>
+<g class="n" style="animation-delay:4.8s"><rect x="360" y="695" width="550" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="714" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="start" class="m" >read_medicine_details(number, total)</text>
+<text x="374" y="731" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >returns (name, stock, price, quantity)</text>
+</g>
+<g class="n" style="animation-delay:5.0s"><rect x="360" y="749" width="550" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="374" y="768" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="start" class="m" >print_final_report(total_medicines, ..., restock_list)</text>
+<text x="374" y="785" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start" >prints the final sales report from 6 values (REPORT_WIDTH)</text>
+</g>
+<g class="n" style="animation-delay:3.12s">
+<rect x="28.0" y="634.0" width="240" height="60" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="148" y="660.0" font-size="13" font-weight="600" fill="#4c1d95" text-anchor="middle" >main()</text>
+<text x="148" y="677.0" font-size="13" font-weight="600" fill="#4c1d95" text-anchor="middle" >for loop over medicines</text>
+</g>
+<g class="n" style="animation-delay:5.4s"><rect x="28" y="718.0" width="240" height="93" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="148" y="739.0" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle" >«constants»</text>
+<text x="40" y="760.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >LOW_STOCK_LIMIT = 10</text>
+<text x="40" y="777.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >PRICE_DECIMALS = 2</text>
+<text x="40" y="794.0" font-size="11.5" font-weight="400" fill="#1e293b" text-anchor="start" class="m" >REPORT_WIDTH = 56</text>
+</g>
+<path class="n" style="animation-delay:2.8s" d="M148,694.0 V718.0" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#ah-gray)"/>
+<g class="n" style="animation-delay:2.9s"><rect x="148.4" y="698.0" width="55.2" height="18" rx="4" fill="#ffffff"/>
+<text x="176" y="712.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle" >«uses»</text>
+</g>
+<path class="n" style="animation-delay:3.0s" d="M268,664.0 L360,610.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:3.1s"><rect x="287.40000000000003" y="624.3" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="638.3" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<path class="n" style="animation-delay:3.2s" d="M268,664.0 L360,718.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:3.3s"><rect x="287.40000000000003" y="683.7" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="697.7" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<path class="n" style="animation-delay:3.4s" d="M268,664.0 L360,772.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:3.5s"><rect x="287.40000000000003" y="713.4" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="318.6" y="727.4" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<path class="n" style="animation-delay:3.6s" d="M910,727.0 H962 V556.0 H912" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<path class="n" style="animation-delay:3.7s" d="M910,718.0 H948 V610.0 H912" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<path class="n" style="animation-delay:3.8s" d="M910,709.0 H934 V664.0 H912" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#ah-purple)"/>
+<g class="n" style="animation-delay:3.9s"><rect x="912.8" y="534.0" width="62.4" height="18" rx="4" fill="#ffffff"/>
+<text x="944" y="548.0" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" >«calls»</text>
+</g>
+<g class="n" style="animation-delay:8.0s">
+<path d="M30,865 H90" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah-purple)"/>
+<text x="100" y="869" font-size="12.5" font-weight="500" fill="#1e293b" text-anchor="start" >«calls»  function call</text>
+<path d="M270,865 H330" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah-gray)"/>
+<text x="340" y="869" font-size="12.5" font-weight="500" fill="#1e293b" text-anchor="start" >«uses»  reads constants</text>
+<rect x="560" y="857" width="22" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="590" y="870" font-size="12.5" font-weight="500" fill="#1e293b" text-anchor="start" >input helper</text>
+<rect x="700" y="857" width="22" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="730" y="870" font-size="12.5" font-weight="500" fill="#1e293b" text-anchor="start" >logic / main</text>
+<rect x="840" y="857" width="22" height="16" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="870" y="870" font-size="12.5" font-weight="500" fill="#1e293b" text-anchor="start" >report</text>
+</g>
+</svg>
