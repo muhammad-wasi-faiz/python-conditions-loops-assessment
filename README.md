@@ -1,183 +1,150 @@
-# Python Conditions & Loops Assessment
+"""
+Smart Pharmacy Inventory & Sales Management System
+--------------------------------------------------
+Topic  : Loop structures (for, range(), conditions inside loops,
+         counters and accumulators)
+Author : Muhammad Wasi Faiz
 
-## Project Overview
-This repository contains two separate, console-based Python applications that solve real-world business problems while demonstrating core Python fundamentals: **conditional statements** and **loop structures**.
+Processes the day's medicine sales: checks stock, calculates revenue,
+updates the remaining stock, warns about low stock and prints a final report.
+"""
 
-| File | Topic | Description |
-|------|-------|-------------|
-| `student_scholarship_system.py` | Conditional statements (`if`, `elif`, `else`) | Scholarship eligibility evaluator |
-| `pharmacy_inventory_system.py` | Loops (`for`, `range()`, counters, accumulators) | Pharmacy inventory & sales manager |
+import math
 
-```
-python-conditions-loops-assessment/
-├── student_scholarship_system.py
-├── pharmacy_inventory_system.py
-└── README.md
-```
+# ---------------------------------------------------------------------------
+# Settings
+# ---------------------------------------------------------------------------
+LOW_STOCK_LIMIT = 10     # remaining stock below this needs restocking
+PRICE_DECIMALS = 2       # prices are rounded to paisa
+REPORT_WIDTH = 56        # width of the report border lines
 
----
 
-## Application 1: Student Scholarship Eligibility System
+# ---------------------------------------------------------------------------
+# Input helpers (each one keeps asking until the value is valid)
+# ---------------------------------------------------------------------------
+def read_name(prompt):
+    """Ask for a medicine name; it cannot be empty."""
+    while True:
+        name = input(prompt).strip()
+        if name:
+            return name
+        print("  Error: the medicine name cannot be empty.")
 
-Evaluates a student for a university scholarship.
 
-**Inputs:** student name, academic marks (%), attendance (%), monthly family income (Rs.)
+def read_whole_number(prompt, minimum):
+    """Ask for a whole number that is at least `minimum`."""
+    while True:
+        text = input(prompt).strip()
+        try:
+            value = int(text)
+        except ValueError:
+            print("  Error: please enter a whole number such as 25.")
+            continue
 
-**Eligibility criteria**
-- Marks >= 80%
-- Attendance >= 85%
-- Monthly family income <= Rs. 50,000
+        if value < minimum:
+            print(f"  Error: the value must be at least {minimum}.")
+        else:
+            return value
 
-**Outcome**
-- All criteria met and marks >= 90% -> **Full Scholarship**
-- All criteria met and marks between 80% and 89.99% -> **Partial Scholarship**
-- Otherwise -> **Not Eligible**, with every failed criterion listed as a reason
 
-A complete evaluation report is printed, and the user may evaluate more students in the same run.
+def read_price(prompt):
+    """Ask for a price per unit; it must be a number greater than zero."""
+    while True:
+        text = input(prompt).strip().replace(",", "")
+        try:
+            value = float(text)
+        except ValueError:
+            print("  Error: please enter a price such as 5.5 or 30.")
+            continue
 
-**Validation:** name must not be empty or contain digits; marks and attendance must be numbers between 0 and 100; income must be a non-negative number. Invalid entries are rejected and the question is repeated.
+        if not math.isfinite(value) or value <= 0:
+            print("  Error: the price must be greater than 0.")
+        else:
+            return round(value, PRICE_DECIMALS)
 
-## Application 2: Smart Pharmacy Inventory & Sales Management System
 
-Processes the day's medicine sales and updates stock.
+def read_medicine_details(number, total):
+    """Collect and validate the four details of one medicine."""
+    print(f"\n--- Medicine {number} of {total} ---")
+    name = read_name("Medicine name: ")
+    stock = read_whole_number("Available stock (units): ", 0)
+    price = read_price("Price per unit (Rs.): ")
+    quantity = read_whole_number("Quantity sold (units): ", 1)
+    return name, stock, price, quantity
 
-**Workflow**
-1. Ask how many medicines will be processed.
-2. A `for` loop with `range()` handles each medicine.
-3. For each: name, available stock, price per unit, quantity sold.
-4. If quantity sold > stock, the sale is rejected; otherwise the sale amount and remaining stock are calculated.
-5. A **low-stock warning** appears when remaining stock is below 10 units.
-6. A revenue **accumulator** and several **counters** track totals.
-7. A **final report** shows total medicines processed, total revenue and medicines requiring restocking.
 
-**Validation:** medicine count must be a whole number >= 1; stock and quantity must be whole numbers >= 0; price must be a number > 0; names cannot be empty.
+# ---------------------------------------------------------------------------
+# Report
+# ---------------------------------------------------------------------------
+def print_final_report(total_medicines, successful_sales, rejected_sales,
+                       total_revenue, restock_count, restock_list):
+    """Print the final sales report."""
+    print()
+    print("=" * REPORT_WIDTH)
+    print("FINAL SALES REPORT".center(REPORT_WIDTH).rstrip())
+    print("=" * REPORT_WIDTH)
+    print(f"Total medicines processed      : {total_medicines}")
+    print(f"Successful sales               : {successful_sales}")
+    print(f"Rejected sales (low stock)     : {rejected_sales}")
+    print(f"Total pharmacy revenue         : Rs. {total_revenue:,.2f}")
+    print(f"Medicines requiring restocking : {restock_count}")
+    if restock_list:
+        print("Restock list:")
+        for position, medicine in enumerate(restock_list, start=1):
+            print(f"  {position}. {medicine}")
+    print("=" * REPORT_WIDTH)
 
-> Note: a medicine is counted as "requiring restocking" whenever its stock after processing is below 10, including medicines whose sale was rejected because of insufficient stock.
 
----
+# ---------------------------------------------------------------------------
+# Program entry point
+# ---------------------------------------------------------------------------
+def main():
+    print("=== Smart Pharmacy Inventory & Sales Management System ===\n")
+    medicine_count = read_whole_number(
+        "How many different medicines to process? ", 1)
 
-## Python Concepts & Techniques Used
-- Variables, constants and meaningful naming
-- `input()` and `print()` with f-string formatting (thousand separators, 2 decimals)
-- Arithmetic operators (`*`, `-`) and comparison operators (`>=`, `<=`, `<`, `>`)
-- Conditional statements: `if`, `elif`, `else`
-- `for` loops with `range()` and `enumerate()`
-- Conditions inside loops
-- Counters (`successful_sales`, `restock_count`) and accumulators (`total_revenue`)
-- `while True` loops for input re-prompting
-- Input validation using `try` / `except ValueError`
-- Functions to keep code organised and reusable
-- Lists to store reasons and restock names
-- Code comments and proper indentation
+    # Accumulator and counters, all start at zero
+    total_revenue = 0.0        # accumulator: adds every sale amount
+    successful_sales = 0       # counter: sales that went through
+    rejected_sales = 0         # counter: sales refused for lack of stock
+    restock_count = 0          # counter: medicines below the stock limit
+    restock_list = []          # names of the medicines to restock
 
-## How to Run
-**Requirements:** Python 3.6 or newer.
+    # One loop pass per medicine
+    for number in range(1, medicine_count + 1):
+        name, stock, price, quantity = read_medicine_details(
+            number, medicine_count)
 
-```bash
-# Clone the repository
-git clone https://github.com/<your-username>/python-conditions-loops-assessment.git
-cd python-conditions-loops-assessment
+        # Is the requested quantity available in stock?
+        if quantity > stock:
+            rejected_sales += 1
+            remaining_stock = stock                      # nothing was sold
+            print(f"  [REJECTED] Only {stock} unit(s) of {name} in stock, "
+                  f"but {quantity} requested.")
+            print(f"  Remaining stock of {name}: {remaining_stock} unit(s) "
+                  f"(unchanged)")
+        else:
+            sale_amount = quantity * price
+            remaining_stock = stock - quantity
+            total_revenue += sale_amount                 # update accumulator
+            successful_sales += 1
+            print(f"  [OK] Sale successful: {quantity} x Rs. {price:,.2f} "
+                  f"= Rs. {sale_amount:,.2f}")
+            print(f"  Remaining stock of {name}: {remaining_stock} unit(s)")
 
-# Run Application 1
-python student_scholarship_system.py
+        # Low-stock check runs for every medicine, sold or rejected
+        if remaining_stock < LOW_STOCK_LIMIT:
+            restock_count += 1
+            restock_list.append(name)
+            print(f"  [WARNING] Low stock: {name} has only "
+                  f"{remaining_stock} unit(s) left. Restock needed!")
 
-# Run Application 2
-python pharmacy_inventory_system.py
-```
-(Use `python3` instead of `python` on macOS/Linux if required.)
+    print_final_report(medicine_count, successful_sales, rejected_sales,
+                       total_revenue, restock_count, restock_list)
 
----
 
-## Sample Execution
-
-### Application 1 - Full Scholarship
-```
-Enter student name: Ali Khan
-Enter academic marks (0-100): 95
-Enter attendance percentage (0-100): 90
-Enter monthly family income (Rs.): 40000
-
-====================================================
-        SCHOLARSHIP EVALUATION REPORT
-====================================================
-Student Name        : Ali Khan
-Academic Marks      : 95.00%   (required: >= 80%)
-Attendance          : 90.00%   (required: >= 85%)
-Monthly Family Inc. : Rs. 40,000.00   (required: <= Rs. 50,000)
-----------------------------------------------------
-Eligibility Status  : ELIGIBLE
-Scholarship Awarded : Full Scholarship
-Result: All eligibility conditions are satisfied. Congratulations!
-====================================================
-```
-
-### Application 1 - Not Eligible
-```
-Enter student name: Bilal
-Enter academic marks (0-100): 70
-Enter attendance percentage (0-100): 60
-Enter monthly family income (Rs.): 80000
-...
-Eligibility Status  : NOT ELIGIBLE
-Scholarship Awarded : None
-Reason(s) for ineligibility:
-  1. Academic marks (70.00%) are below the required 80%.
-  2. Attendance (60.00%) is below the required 85%.
-  3. Monthly family income (Rs. 80,000.00) exceeds the limit of Rs. 50,000.
-```
-
-### Application 2 - Pharmacy Sales
-```
-How many different medicines to process? 3
-
---- Medicine 1 of 3 ---
-Medicine name: Panadol
-Available stock (units): 50
-Price per unit (Rs.): 5.5
-Quantity sold (units): 45
-  ✓ Sale successful: 45 x Rs. 5.50 = Rs. 247.50
-  Remaining stock of Panadol: 5 unit(s)
-  ⚠ LOW STOCK WARNING: Panadol has only 5 unit(s) left. Restock needed!
-
---- Medicine 2 of 3 ---
-Medicine name: Amoxil
-Available stock (units): 20
-Price per unit (Rs.): 30
-Quantity sold (units): 25
-  ✗ Sale rejected: only 20 unit(s) of Amoxil in stock, but 25 requested.
-
---- Medicine 3 of 3 ---
-Medicine name: Brufen
-Available stock (units): 100
-Price per unit (Rs.): 8
-Quantity sold (units): 20
-  ✓ Sale successful: 20 x Rs. 8.00 = Rs. 160.00
-  Remaining stock of Brufen: 80 unit(s)
-
-========================================================
-                  FINAL SALES REPORT
-========================================================
-Total medicines processed      : 3
-Successful sales               : 2
-Rejected sales (low stock)     : 1
-Total pharmacy revenue         : Rs. 407.50
-Medicines requiring restocking : 1
-Restock list:
-  1. Panadol
-========================================================
-```
-
-## Test Scenarios Covered
-| Program | Scenario | Expected result |
-|---------|----------|-----------------|
-| Scholarship | Marks 95, att. 90, income 40,000 | Full Scholarship |
-| Scholarship | Marks 85, att. 88, income 30,000 | Partial Scholarship |
-| Scholarship | Marks 70, att. 60, income 80,000 | Not eligible (3 reasons) |
-| Scholarship | Letters / out-of-range values | Error shown, re-prompt |
-| Pharmacy | Quantity <= stock | Sale processed, revenue updated |
-| Pharmacy | Quantity > stock | Sale rejected, stock unchanged |
-| Pharmacy | Remaining stock < 10 | Low-stock warning, restock counter +1 |
-| Pharmacy | Negative / non-numeric input | Error shown, re-prompt |
-
-## Author
-Your Name - Your Student ID
+if __name__ == "__main__":
+    try:
+        main()
+    except (KeyboardInterrupt, EOFError):
+        print("\nInput ended. Program stopped.")
